@@ -1,0 +1,87 @@
+{
+  "explainer_type": "LinearExplainer",
+  "samples_evaluated": 250,
+  "top_features": [
+    {
+      "feature": "tenure",
+      "mean_abs_shap": 0.60903
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "mean_abs_shap": 0.56695
+    },
+    {
+      "feature": "MonthlyCharges",
+      "mean_abs_shap": 0.51273
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "mean_abs_shap": 0.51236
+    },
+    {
+      "feature": "Contract_Two year",
+      "mean_abs_shap": 0.29628
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "mean_abs_shap": 0.24633
+    },
+    {
+      "feature": "num_addon_services",
+      "mean_abs_shap": 0.23684
+    },
+    {
+      "feature": "is_high_value_month_to_month",
+      "mean_abs_shap": 0.21599
+    },
+    {
+      "feature": "has_support_or_security",
+      "mean_abs_shap": 0.21592
+    },
+    {
+      "feature": "Partner_Yes",
+      "mean_abs_shap": 0.13472
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "mean_abs_shap": 0.12408
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "mean_abs_shap": 0.12016
+    },
+    {
+      "feature": "SeniorCitizen",
+      "mean_abs_shap": 0.11113
+    },
+    {
+      "feature": "Dependents_Yes",
+      "mean_abs_shap": 0.10819
+    },
+    {
+      "feature": "TotalCharges",
+      "mean_abs_shap": 0.09796
+    },
+    {
+      "feature": "TechSupport_No",
+      "mean_abs_shap": 0.0968
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "mean_abs_shap": 0.09584
+    },
+    {
+      "feature": "tenure_group_49-60",
+      "mean_abs_shap": 0.09535
+    },
+    {
+      "feature": "InternetService_DSL",
+      "mean_abs_shap": 0.09233
+    },
+    {
+      "feature": "Contract_One year",
+      "mean_abs_shap": 0.09137
+    }
+  ],
+  "disclaimer": "SHAP values quantify feature contributions to model predictions based on statistical associations in historical data; they do not prove causality."
+}

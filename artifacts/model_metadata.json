@@ -1,0 +1,169 @@
+{
+  "project": "Customer Churn Intelligence",
+  "author": "Suraj Prajapati",
+  "model_version": "2.0.0",
+  "trained_at_utc": "2026-12-22T18:41:58.140046+00:00",
+  "dataset_path": "C:\\projects\\Customer-Survival-Analysis-and-Churn-Prediction-master\\data\\sample\\telco_churn_sample.csv",
+  "dataset_source": "synthetic_demonstration",
+  "n_rows_total": 2500,
+  "n_train": 2000,
+  "n_test": 500,
+  "random_seed": 42,
+  "cv_folds": 5,
+  "selected_model": "Logistic Regression",
+  "calibration": {
+    "applied": true,
+    "method": "sigmoid",
+    "uncalibrated_brier": 0.1498,
+    "calibrated_brier": 0.1394,
+    "uncalibrated_roc_auc": 0.8659,
+    "calibrated_roc_auc": 0.8662
+  },
+  "default_decision_threshold": 0.5,
+  "recommended_f1_threshold": 0.3,
+  "validation_report": {
+    "is_valid": true,
+    "row_count": 2500,
+    "column_count": 21,
+    "duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "missing_values": {},
+    "errors": [],
+    "warnings": []
+  },
+  "imbalance_analysis": {
+    "full": {
+      "total_samples": 2500,
+      "non_churn_count": 1617,
+      "churn_count": 883,
+      "non_churn_rate": 0.6468,
+      "churn_rate": 0.3532,
+      "imbalance_ratio_neg_to_pos": 1.831,
+      "recommended_scale_pos_weight": 1.831
+    },
+    "train": {
+      "total_samples": 2000,
+      "non_churn_count": 1294,
+      "churn_count": 706,
+      "non_churn_rate": 0.647,
+      "churn_rate": 0.353,
+      "imbalance_ratio_neg_to_pos": 1.833,
+      "recommended_scale_pos_weight": 1.833
+    },
+    "test": {
+      "total_samples": 500,
+      "non_churn_count": 323,
+      "churn_count": 177,
+      "non_churn_rate": 0.646,
+      "churn_rate": 0.354,
+      "imbalance_ratio_neg_to_pos": 1.825,
+      "recommended_scale_pos_weight": 1.825
+    }
+  },
+  "selected_model_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.808,
+    "precision": 0.7396,
+    "recall": 0.7062,
+    "f1_score": 0.7225,
+    "roc_auc": 0.8662,
+    "pr_auc": 0.7538,
+    "brier_score": 0.1394,
+    "confusion_matrix": {
+      "matrix": [
+        [
+          279,
+          44
+        ],
+        [
+          52,
+          125
+        ]
+      ],
+      "tn": 279,
+      "fp": 44,
+      "fn": 52,
+      "tp": 125
+    }
+  },
+  "selected_model_metrics_at_optimal_threshold": {
+    "threshold": 0.3,
+    "accuracy": 0.778,
+    "precision": 0.6352,
+    "recall": 0.8757,
+    "f1_score": 0.7363,
+    "roc_auc": 0.8662,
+    "pr_auc": 0.7538,
+    "brier_score": 0.1394,
+    "confusion_matrix": {
+      "matrix": [
+        [
+          234,
+          89
+        ],
+        [
+          22,
+          155
+        ]
+      ],
+      "tn": 234,
+      "fp": 89,
+      "fn": 22,
+      "tp": 155
+    }
+  },
+  "cox_concordance_index": 0.8113,
+  "shap_explainer_type": "LinearExplainer",
+  "feature_names": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "avg_monthly_spend",
+    "charge_delta",
+    "num_addon_services",
+    "has_support_or_security",
+    "is_high_value_month_to_month",
+    "SeniorCitizen",
+    "gender_Male",
+    "Partner_Yes",
+    "Dependents_Yes",
+    "PhoneService_Yes",
+    "MultipleLines_No",
+    "MultipleLines_No phone service",
+    "MultipleLines_Yes",
+    "InternetService_DSL",
+    "InternetService_Fiber optic",
+    "InternetService_No",
+    "OnlineSecurity_No",
+    "OnlineSecurity_No internet service",
+    "OnlineSecurity_Yes",
+    "OnlineBackup_No",
+    "OnlineBackup_No internet service",
+    "OnlineBackup_Yes",
+    "DeviceProtection_No",
+    "DeviceProtection_No internet service",
+    "DeviceProtection_Yes",
+    "TechSupport_No",
+    "TechSupport_No internet service",
+    "TechSupport_Yes",
+    "StreamingTV_No",
+    "StreamingTV_No internet service",
+    "StreamingTV_Yes",
+    "StreamingMovies_No",
+    "StreamingMovies_No internet service",
+    "StreamingMovies_Yes",
+    "Contract_Month-to-month",
+    "Contract_One year",
+    "Contract_Two year",
+    "PaperlessBilling_Yes",
+    "PaymentMethod_Bank transfer (automatic)",
+    "PaymentMethod_Credit card (automatic)",
+    "PaymentMethod_Electronic check",
+    "PaymentMethod_Mailed check",
+    "tenure_group_0-12",
+    "tenure_group_13-24",
+    "tenure_group_25-48",
+    "tenure_group_49-60",
+    "tenure_group_61+"
+  ]
+}

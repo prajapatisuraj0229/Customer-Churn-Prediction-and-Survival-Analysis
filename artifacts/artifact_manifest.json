@@ -1,0 +1,17 @@
+{
+  "churn_model": {
+    "filename": "churn_model.joblib",
+    "sha256": "8628e7e5d5d99483d0767257927b34b2eef1c9a6e599c6471b4a01cf52dc5ea9",
+    "size_bytes": 15737
+  },
+  "cox_model": {
+    "filename": "cox_model.joblib",
+    "sha256": "deabb8b98d9432fdaeb5aa330660099b781d021c3156a514d65f4178ec2824bc",
+    "size_bytes": 318329
+  },
+  "background_sample": {
+    "filename": "background_sample.joblib",
+    "sha256": "89e2d5c94cf23627477e816a21754a32e6b6f224a06a67d2094eb34a56e22221",
+    "size_bytes": 12347
+  }
+}
